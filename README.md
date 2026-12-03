@@ -74,3 +74,7 @@ closed_world_replay.sh     Replay entry point for the primary study and order ch
 ```
 
 [Initial pilot methods](RESEARCH.md) · [Sensitivity methods](ROUND2.md) · [Model and data attribution](ATTRIBUTION.md) · [Checkpoint release and checksums](https://github.com/statsleelab/autoquant/releases/tag/research-v1)
+
+## Contributors
+
+[@dleelab](https://github.com/dleelab)
