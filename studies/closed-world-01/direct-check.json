@@ -1,0 +1,8 @@
+{
+  "code": "468468",
+  "tensor_bytes": 1359576064,
+  "verified_modules": 197,
+  "max_passage_nll_error": 0.0,
+  "direct_nll": 2.8746575322871966,
+  "assembled_nll": 2.8746575322871966
+}

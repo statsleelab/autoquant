@@ -1,0 +1,6 @@
+{
+  "name": "qwen3.5:9b",
+  "digest": "6488c96fa5faab64bb65cbd30d4289e20e6130ef535a93ef9a49f42eda893ea7",
+  "temperature": 0.25,
+  "pi_autoresearch": "2.2.0"
+}

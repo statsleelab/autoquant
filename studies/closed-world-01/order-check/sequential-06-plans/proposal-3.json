@@ -1,0 +1,136 @@
+{
+  "selected": [
+    "468864"
+  ],
+  "reasons": [
+    "This candidate replaces the most sensitive 4-bit group (index 0, prior=0.0344) with an 8-bit block while maintaining high precision in other groups, directly addressing the largest observed NLL increase from prior experiments."
+  ],
+  "requests": [
+    {
+      "publicInfo": {
+        "single_group_prior": [
+          0.034403,
+          0.009278,
+          0.005894,
+          0.003096,
+          0.003039,
+          0.015433
+        ],
+        "observed": [
+          {
+            "code": "846864",
+            "nll": 2.84037557,
+            "feasible": true
+          },
+          {
+            "code": "684864",
+            "nll": 2.85299238,
+            "feasible": true
+          },
+          {
+            "code": "486486",
+            "nll": 2.87297451,
+            "feasible": true
+          }
+        ],
+        "available": [
+          "864846",
+          "644868",
+          "484866",
+          "446688",
+          "448866",
+          "464886",
+          "848646",
+          "864468",
+          "468864",
+          "868464",
+          "684684",
+          "648648",
+          "864684",
+          "464688",
+          "646488",
+          "848664",
+          "448686",
+          "688464",
+          "466848",
+          "664884",
+          "644886",
+          "686448",
+          "484668",
+          "664488",
+          "468468",
+          "684846",
+          "884664",
+          "846468",
+          "884646",
+          "486846",
+          "868644",
+          "864864",
+          "446886",
+          "684468",
+          "486864",
+          "464868",
+          "684486",
+          "648864",
+          "886446",
+          "864648",
+          "686484",
+          "488466",
+          "486648",
+          "644688",
+          "866448",
+          "844686",
+          "488646",
+          "648468",
+          "648684",
+          "886644",
+          "468846",
+          "846486",
+          "688644",
+          "668844",
+          "668448",
+          "844668",
+          "884466",
+          "686844",
+          "844866",
+          "448668",
+          "688446",
+          "866484",
+          "484686",
+          "466488",
+          "868446",
+          "684648",
+          "646884",
+          "646848",
+          "466884",
+          "468648",
+          "468486",
+          "486468",
+          "886464",
+          "648486",
+          "846648",
+          "488664",
+          "848466",
+          "648846",
+          "664848",
+          "446868",
+          "846684",
+          "486684",
+          "864486",
+          "846846",
+          "668484",
+          "866844",
+          "468684"
+        ],
+        "already_locked": [
+          "468864"
+        ]
+      },
+      "need": 1,
+      "text": "{\"codes\":[\"468864\"],\"reason\":\"This candidate replaces the most sensitive 4-bit group (index 0, prior=0.0344) with an 8-bit block while maintaining high precision in other groups, directly addressing the largest observed NLL increase from prior experiments.\"}",
+      "eval_count": 65,
+      "total_duration": 8454621917
+    }
+  ],
+  "observations_at_lock": 3
+}

@@ -1,0 +1,36 @@
+{
+  "seed": 1543,
+  "development_passages": 128,
+  "test_passages": 256,
+  "arc_questions": 256,
+  "shared": [
+    "bf16",
+    "q8",
+    "b11",
+    "b22"
+  ],
+  "fixed": [
+    "b21",
+    "b32",
+    "b23",
+    "b33",
+    "b43"
+  ],
+  "trials_per_arm": 5,
+  "space": "Leave tied embedding at 8 bits. Lower central blocks 8..19 plus L pairs to the left and R pairs to the right; each side is 0..4.",
+  "adaptive": "Greedy measured neighbor search. Rank untested neighbors of eligible measured layouts by predicted feasibility, then size and predicted loss. Update least-squares marginal log-PPL slopes after each trial.",
+  "selection": "Minimize measured generation peak among passing configurations, then perplexity. Ties share measurements. Each arm receives only its own history and the common seeds.",
+  "gates": "PPL <= 1.05x BF16; median decode speed >= 0.90x BF16. Final gates applied to both prompt lengths.",
+  "final": "Independently resample test articles, excluding previously scored articles and passage text. Seeded round-robin across articles. Two fresh processes in reversed layout order for 16- and 2048-token prompts. ARC scored once.",
+  "inference": "Passage PPL uses up to 128 tokens. Quality confidence uses paired article-cluster bootstrap, 4000 draws. Uniform 8-bit remains default unless preregistered adaptive candidate passes both point gates, upper one-sided 95% PPL loss <=5%, has lower peak than q8 on both profiles, and ARC accuracy drop <=3 percentage points vs BF16.",
+  "arc": {
+    "repo": "allenai/ai2_arc",
+    "revision": "210d026faf9955653af8916fad021475a3f00453",
+    "file": "ARC-Challenge/test-00000-of-00001.parquet",
+    "method": "256 seeded four-option questions. Zero-shot next-token scores of space-prefixed letters A-D. Ties break in original choice order."
+  },
+  "model": "Qwen/Qwen2.5-1.5B",
+  "model_revision": "8faed761d45a263340a0528343f099c05c9a4323",
+  "dataset": "Salesforce/wikitext",
+  "data_revision": "b08601e04326c79dfdd32d625aee71d232d685c3"
+}

@@ -1,0 +1,349 @@
+{
+  "experiment_id": "20261203T034432Z-4a52cdf2",
+  "label": "pilot-a5a9c3fc-heldout-1",
+  "model": "Qwen/Qwen2.5-1.5B",
+  "model_revision": "8faed761d45a263340a0528343f099c05c9a4323",
+  "tokenizer_revision": "8faed761d45a263340a0528343f099c05c9a4323",
+  "quantization": "bf16",
+  "seed": 17,
+  "group_size": null,
+  "mode": null,
+  "data": {
+    "repository": "Salesforce/wikitext",
+    "revision": "b08601e04326c79dfdd32d625aee71d232d685c3",
+    "file": "wikitext-2-raw-v1/test-00000-of-00001.parquet",
+    "split": "test",
+    "passages": 32,
+    "min_tokens": 64,
+    "max_tokens": 128,
+    "sha256": "5f1bea067869d04849c0f975a2b29c4ff47d867f484f5010ea5e861eab246d91"
+  },
+  "file_sha256": {
+    "assets.py": "cde3a962d3e352bbf598a1027d55357c96021b73d14e49c77915b209f1da991c",
+    "requirements.lock": "63ce66686d4deafb9e9d18d799cac53f2dd88c7b6c046043b7f88188e394090a",
+    "benchmark.py": "f4f5382bad9bd8598129f1d8299a810f748ebb4f9f09f4676b9d38cd681b8e21",
+    "quant_trial.py": "5602c5baba5b3a8477446ad86221ba52b982f5a43db726959c914b37ad69b304"
+  },
+  "environment": {
+    "architecture": "arm64",
+    "macos": "15.1",
+    "os_build": "24B2083",
+    "python": "3.12.13",
+    "device": {
+      "device_name": "Apple M4",
+      "max_recommended_working_set_size": 11453251584,
+      "memory_size": 17179869184,
+      "architecture": "applegpu_g16g",
+      "max_buffer_length": 8589934592,
+      "resource_limit": 499000
+    },
+    "git": "git version 2.39.5 (Apple Git-154)",
+    "packages": {
+      "shellingham": "1.5.4",
+      "markdown-it-py": "4.3.0",
+      "mlx-lm": "0.32.2",
+      "sentencepiece": "0.2.3",
+      "httpx2": "2.17.0",
+      "regex": "2026.12.2",
+      "protobuf": "7.36.2",
+      "tokenizers": "0.23.3",
+      "httpcore2": "2.17.0",
+      "numpy": "2.5.5",
+      "Pygments": "2.21.0",
+      "tomlkit": "0.15.3",
+      "transformers": "5.25.1",
+      "pydantic_core": "2.50.5",
+      "annotated-doc": "0.0.7",
+      "pydantic": "2.14.4",
+      "rich": "15.0.0",
+      "mlx": "0.32.5",
+      "typer": "0.29.3",
+      "huggingface_hub": "2.5.0",
+      "click": "8.5.1",
+      "pyarrow": "26.0.1",
+      "packaging": "26.4",
+      "safetensors": "0.8.0",
+      "typing-inspection": "0.4.5",
+      "tqdm": "4.70.1",
+      "h11": "0.16.0",
+      "mdurl": "0.1.2",
+      "filelock": "4.3.2",
+      "fsspec": "2026.9.0",
+      "truststore": "0.10.5",
+      "Jinja2": "3.1.6",
+      "annotated-types": "0.8.0",
+      "pip": "26.1",
+      "anyio": "4.16.0",
+      "mlx-metal": "0.32.5",
+      "typing_extensions": "4.16.0",
+      "MarkupSafe": "3.0.4",
+      "hf-xet": "1.8.0",
+      "kernels": "0.19.1",
+      "PyYAML": "6.0.4",
+      "idna": "3.20"
+    }
+  },
+  "weight_dtypes": [
+    "mlx.core.bfloat16"
+  ],
+  "generation": {
+    "prompt": "A weather station records the temperature every hour. Over the course of a day,",
+    "prompt_tokens": 16,
+    "generated_tokens_per_trial": 64,
+    "warmups": 1,
+    "measured_repeats": 3,
+    "token_ids": [
+      279,
+      9315,
+      518,
+      220,
+      16,
+      17,
+      25,
+      15,
+      15,
+      5851,
+      374,
+      220,
+      22,
+      17,
+      12348,
+      68723,
+      13,
+      3216,
+      220,
+      18,
+      25,
+      15,
+      15,
+      5851,
+      11,
+      279,
+      9315,
+      702,
+      40382,
+      311,
+      220,
+      23,
+      19,
+      12348,
+      68723,
+      13,
+      1416,
+      279,
+      9315,
+      9539,
+      311,
+      10000,
+      518,
+      279,
+      1852,
+      4379,
+      11,
+      1128,
+      686,
+      387,
+      279,
+      9315,
+      518,
+      220,
+      21,
+      25,
+      15,
+      15,
+      5851,
+      5267,
+      1249,
+      8253,
+      279,
+      9315
+    ],
+    "text": " the temperature at 12:00 PM is 72 degrees Fahrenheit. By 3:00 PM, the temperature has risen to 84 degrees Fahrenheit. If the temperature continues to rise at the same rate, what will be the temperature at 6:00 PM?\nTo determine the temperature",
+    "trials": [
+      {
+        "ttft_ms": 99.39408302307129,
+        "decode_tokens_s": 29.915320654872087
+      },
+      {
+        "ttft_ms": 103.7389999255538,
+        "decode_tokens_s": 30.12941300114032
+      },
+      {
+        "ttft_ms": 103.39462500996888,
+        "decode_tokens_s": 29.85785941384934
+      }
+    ],
+    "median_ttft_ms": 103.39462500996888,
+    "median_decode_tokens_s": 29.915320654872087
+  },
+  "generation_peak_mlx_bytes_since_launch": 3104770772,
+  "quality": {
+    "perplexity": 18.03255106496236,
+    "predictions": 3503,
+    "passages": [
+      {
+        "row": 3,
+        "predictions": 127,
+        "nll_sum": 277.5006408691406
+      },
+      {
+        "row": 4,
+        "predictions": 127,
+        "nll_sum": 345.92913818359375
+      },
+      {
+        "row": 11,
+        "predictions": 127,
+        "nll_sum": 335.9813232421875
+      },
+      {
+        "row": 12,
+        "predictions": 127,
+        "nll_sum": 367.2754211425781
+      },
+      {
+        "row": 16,
+        "predictions": 127,
+        "nll_sum": 391.1082763671875
+      },
+      {
+        "row": 17,
+        "predictions": 127,
+        "nll_sum": 440.8543701171875
+      },
+      {
+        "row": 34,
+        "predictions": 117,
+        "nll_sum": 220.04998779296875
+      },
+      {
+        "row": 35,
+        "predictions": 120,
+        "nll_sum": 319.44287109375
+      },
+      {
+        "row": 39,
+        "predictions": 127,
+        "nll_sum": 405.3389892578125
+      },
+      {
+        "row": 43,
+        "predictions": 99,
+        "nll_sum": 239.57351684570312
+      },
+      {
+        "row": 46,
+        "predictions": 127,
+        "nll_sum": 364.5355224609375
+      },
+      {
+        "row": 47,
+        "predictions": 67,
+        "nll_sum": 172.63397216796875
+      },
+      {
+        "row": 48,
+        "predictions": 127,
+        "nll_sum": 360.29437255859375
+      },
+      {
+        "row": 49,
+        "predictions": 127,
+        "nll_sum": 302.54107666015625
+      },
+      {
+        "row": 50,
+        "predictions": 67,
+        "nll_sum": 198.92214965820312
+      },
+      {
+        "row": 54,
+        "predictions": 127,
+        "nll_sum": 370.05267333984375
+      },
+      {
+        "row": 56,
+        "predictions": 101,
+        "nll_sum": 246.20852661132812
+      },
+      {
+        "row": 57,
+        "predictions": 127,
+        "nll_sum": 371.3801574707031
+      },
+      {
+        "row": 63,
+        "predictions": 127,
+        "nll_sum": 370.88116455078125
+      },
+      {
+        "row": 67,
+        "predictions": 127,
+        "nll_sum": 325.1436767578125
+      },
+      {
+        "row": 68,
+        "predictions": 94,
+        "nll_sum": 246.33151245117188
+      },
+      {
+        "row": 78,
+        "predictions": 109,
+        "nll_sum": 347.1201477050781
+      },
+      {
+        "row": 79,
+        "predictions": 69,
+        "nll_sum": 253.41488647460938
+      },
+      {
+        "row": 83,
+        "predictions": 109,
+        "nll_sum": 360.30645751953125
+      },
+      {
+        "row": 84,
+        "predictions": 74,
+        "nll_sum": 282.27398681640625
+      },
+      {
+        "row": 85,
+        "predictions": 80,
+        "nll_sum": 231.44468688964844
+      },
+      {
+        "row": 89,
+        "predictions": 127,
+        "nll_sum": 411.30517578125
+      },
+      {
+        "row": 90,
+        "predictions": 113,
+        "nll_sum": 410.9146728515625
+      },
+      {
+        "row": 92,
+        "predictions": 84,
+        "nll_sum": 291.673828125
+      },
+      {
+        "row": 96,
+        "predictions": 74,
+        "nll_sum": 221.62039184570312
+      },
+      {
+        "row": 97,
+        "predictions": 94,
+        "nll_sum": 293.9060974121094
+      },
+      {
+        "row": 98,
+        "predictions": 127,
+        "nll_sum": 355.3416748046875
+      }
+    ]
+  },
+  "peak_mlx_bytes": 3323441300,
+  "peak_process_rss_bytes": 3407659008,
+  "status": "success"
+}

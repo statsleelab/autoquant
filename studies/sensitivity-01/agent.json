@@ -1,0 +1,55 @@
+{
+  "history": [
+    {
+      "layout": "low:0,1",
+      "record": "20261203T061540Z-d08b4777",
+      "peak_bytes": 1840525524,
+      "perplexity": 12.602218497741003,
+      "speed": 63.81341899715764,
+      "ttft": 51.60324997268617,
+      "status": "keep",
+      "hypothesis": "Grouping the two most stable low-bit groups (0 and 1) minimizes peak memory by maximizing shared quantization overhead while preserving the lowest combined PPL delta (-0.043), effectively neutralizing the variance seen in higher groups like 6 and 7."
+    },
+    {
+      "layout": "low:0,1,2",
+      "record": "20261203T061620Z-13777b85",
+      "peak_bytes": 1746940116,
+      "perplexity": 12.728050190979744,
+      "speed": 68.2090390478232,
+      "ttft": 48.82283299230039,
+      "status": "checks_failed",
+      "hypothesis": "Group 2 offers the best balance of speed retention (60.45) and minimal PPL penalty (-0.00098 vs baseline), whereas Group 7 incurs a severe PPL ceiling breach (+0.42) despite higher speed; adding Group 3 would dilute the gains from Group 2's stability."
+    },
+    {
+      "layout": "low:0,1,4",
+      "record": "20261203T061701Z-2454120b",
+      "peak_bytes": 1746940116,
+      "perplexity": 12.63386183129519,
+      "speed": 68.97615120151828,
+      "ttft": 49.31770800612867,
+      "status": "keep",
+      "hypothesis": "Group 4 exhibits the most favorable trade-off among eligible candidates, offering a slight PPL reduction (12.0839) compared to the baseline while maintaining high speed (61.21), avoiding the severe passage-specific degradation seen in groups 5 and 6."
+    },
+    {
+      "layout": "low:0,1,4,6",
+      "record": "20261203T061743Z-41bc0dfc",
+      "peak_bytes": 1653354708,
+      "perplexity": 12.792157903214992,
+      "speed": 72.66677999129038,
+      "ttft": 46.643959009088576,
+      "status": "checks_failed",
+      "hypothesis": "Group 4 offers the optimal balance of speed and stability among the remaining candidates, while Group 6 provides a unique low-bit configuration that mitigates specific passage damages without triggering the catastrophic failure seen in Group 2 or 7."
+    },
+    {
+      "layout": "low:0,1,4,7",
+      "record": "20261203T061829Z-2b3354bb",
+      "peak_bytes": 1617768652,
+      "perplexity": 13.524193599137092,
+      "speed": 74.25896116525254,
+      "ttft": 47.67250001896173,
+      "status": "checks_failed",
+      "hypothesis": "Group 7 (tied embedding) is the most robust candidate for a 4-bit reduction due to its high memory savings (123 MiB vs ~89 MiB) and relatively stable PPL impact compared to other groups; combining it with the best-performing gate groups (0, 1, 4) maximizes memory efficiency while keeping PPL degradation within acceptable bounds."
+    }
+  ],
+  "pi_repository": "pi-a2209bc3"
+}

@@ -1,0 +1,152 @@
+{
+  "selected": [
+    "886644"
+  ],
+  "reasons": [
+    "The prior for the first group is highest (0.0344), suggesting 8-bit precision there is critical, and this code maintains 8-bit in the first two groups while using lower bits elsewhere to potentially minimize NLL."
+  ],
+  "requests": [
+    {
+      "publicInfo": {
+        "single_group_prior": [
+          0.034403,
+          0.009278,
+          0.005894,
+          0.003096,
+          0.003039,
+          0.015433
+        ],
+        "observed": [
+          {
+            "code": "488664",
+            "nll": 2.88757495,
+            "feasible": true
+          },
+          {
+            "code": "486648",
+            "nll": 2.88127599,
+            "feasible": true
+          },
+          {
+            "code": "848664",
+            "nll": 2.84352967,
+            "feasible": true
+          },
+          {
+            "code": "864684",
+            "nll": 2.85425498,
+            "feasible": true
+          },
+          {
+            "code": "864864",
+            "nll": 2.85205472,
+            "feasible": true
+          },
+          {
+            "code": "886464",
+            "nll": 2.84311563,
+            "feasible": true
+          },
+          {
+            "code": "668448",
+            "nll": 2.84119155,
+            "feasible": true
+          }
+        ],
+        "available": [
+          "466848",
+          "848646",
+          "684684",
+          "884664",
+          "488646",
+          "644886",
+          "866844",
+          "486684",
+          "466488",
+          "486846",
+          "484668",
+          "648684",
+          "866448",
+          "684486",
+          "644868",
+          "468486",
+          "868464",
+          "664848",
+          "488466",
+          "648648",
+          "446886",
+          "866484",
+          "846486",
+          "688464",
+          "684864",
+          "886644",
+          "464886",
+          "844668",
+          "864468",
+          "846684",
+          "486468",
+          "446688",
+          "466884",
+          "468864",
+          "884646",
+          "464868",
+          "484866",
+          "468468",
+          "668484",
+          "684846",
+          "864846",
+          "484686",
+          "646488",
+          "688644",
+          "664884",
+          "684468",
+          "668844",
+          "686484",
+          "448866",
+          "486864",
+          "886446",
+          "686448",
+          "468846",
+          "648468",
+          "846846",
+          "848466",
+          "686844",
+          "688446",
+          "648846",
+          "846648",
+          "448668",
+          "864486",
+          "648486",
+          "448686",
+          "846468",
+          "884466",
+          "844686",
+          "868446",
+          "648864",
+          "468648",
+          "846864",
+          "468684",
+          "844866",
+          "486486",
+          "644688",
+          "684648",
+          "446868",
+          "664488",
+          "646848",
+          "464688",
+          "868644",
+          "646884",
+          "864648"
+        ],
+        "already_locked": [
+          "886644"
+        ]
+      },
+      "need": 1,
+      "text": "{\"codes\":[\"886644\"],\"reason\":\"The prior for the first group is highest (0.0344), suggesting 8-bit precision there is critical, and this code maintains 8-bit in the first two groups while using lower bits elsewhere to potentially minimize NLL.\"}",
+      "eval_count": 63,
+      "total_duration": 8726169333
+    }
+  ],
+  "observations_at_lock": 7
+}

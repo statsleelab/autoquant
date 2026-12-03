@@ -1,0 +1,10 @@
+{
+  "status": "Post-hoc sensitivity analysis prompted by presentation-position concentration in the primary study. Do not pool.",
+  "repetitions": 8,
+  "paired_with_primary_starts": "first eight",
+  "budget": 10,
+  "modified": "only candidate presentation and enum order",
+  "order": "SHA256(layout-order-control-v1:<rep>:<code>), sorted ascending; fixed for both arms across a paired repetition",
+  "outcomes": "first-list-position frequency, median selection position, group-zero 4-bit frequency, rank and NLL regret versus primary first eight and same random/heuristic controls",
+  "holdout": "no retuning or separate confirmatory claim"
+}

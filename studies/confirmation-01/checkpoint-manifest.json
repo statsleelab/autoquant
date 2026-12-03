@@ -1,0 +1,40 @@
+{
+  "layout": "q8",
+  "directory": "studies/confirmation-01/checkpoint",
+  "files": {
+    "README.md": {
+      "bytes": 81,
+      "sha256": "748c964f9b7e5f2c3770ce013bbc0153be7c54311d9692c343b6188eefe77ac6"
+    },
+    "chat_template.jinja": {
+      "bytes": 2427,
+      "sha256": "44d5f08f3f72b837eaad09f13a54c1f9f4eb58d75240334548b7fd52a5437fa5"
+    },
+    "config.json": {
+      "bytes": 54924,
+      "sha256": "8eaaba5fbcdd83f8cf1eb530edd8ce2fd77fd132d9ba22abb17491ba512e1484"
+    },
+    "generation_config.json": {
+      "bytes": 138,
+      "sha256": "8c970692323e3ea0e9b8b0a4dca79388d31226e41f83c9fd6014804280ebf6e8"
+    },
+    "model.safetensors": {
+      "bytes": 1640414361,
+      "sha256": "46eb6e121f4cb05f9de5e5bfb5dcc566f4313e7d23ca2cca4667878916d23554"
+    },
+    "model.safetensors.index.json": {
+      "bytes": 51610,
+      "sha256": "baf0cc536e65f29d775241b84a00acaa74e2ee16a68cec359ffbb799b399084d"
+    },
+    "tokenizer.json": {
+      "bytes": 11421892,
+      "sha256": "3fd169731d2cbde95e10bf356d66d5997fd885dd8dbb6fb4684da3f23b2585d8"
+    },
+    "tokenizer_config.json": {
+      "bytes": 732,
+      "sha256": "0ef40ad4946b9af6b4faec11f4551a32c6595fbee6ee67788e3e79ede3838a04"
+    }
+  },
+  "bytes": 1651946165,
+  "reproducible_greedy_tokens": 64
+}

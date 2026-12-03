@@ -1,0 +1,4 @@
+{
+  "maxIterations": 6,
+  "selectionStrategy": "pareto"
+}

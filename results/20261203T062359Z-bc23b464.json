@@ -1,0 +1,368 @@
+{
+  "experiment_id": "20261203T062359Z-bc23b464",
+  "label": "sensitivity-01-final-short-2",
+  "model": "Qwen/Qwen2.5-1.5B",
+  "model_revision": "8faed761d45a263340a0528343f099c05c9a4323",
+  "tokenizer_revision": "8faed761d45a263340a0528343f099c05c9a4323",
+  "quantization": "bf16",
+  "seed": 17,
+  "group_size": null,
+  "mode": null,
+  "data": {
+    "repository": "Salesforce/wikitext",
+    "revision": "b08601e04326c79dfdd32d625aee71d232d685c3",
+    "file": "wikitext-2-raw-v1/test-00000-of-00001.parquet",
+    "split": "test",
+    "row_start": 2000,
+    "passages": 32,
+    "min_tokens": 64,
+    "max_tokens": 128,
+    "sha256": "5f1bea067869d04849c0f975a2b29c4ff47d867f484f5010ea5e861eab246d91"
+  },
+  "file_sha256": {
+    "assets.py": "cde3a962d3e352bbf598a1027d55357c96021b73d14e49c77915b209f1da991c",
+    "requirements.lock": "63ce66686d4deafb9e9d18d799cac53f2dd88c7b6c046043b7f88188e394090a",
+    "benchmark.py": "7666918619b2bb81b05f2bdd32a8b53b79f9ce695d9a08b79af1766ead952588",
+    "quant_trial.py": "6146c76c02b0aa0fee820346702abfa193a91e73fc8eaac47921a34f0d8f86c8"
+  },
+  "environment": {
+    "architecture": "arm64",
+    "macos": "15.1",
+    "os_build": "24B2083",
+    "python": "3.12.13",
+    "device": {
+      "device_name": "Apple M4",
+      "max_recommended_working_set_size": 11453251584,
+      "memory_size": 17179869184,
+      "architecture": "applegpu_g16g",
+      "max_buffer_length": 8589934592,
+      "resource_limit": 499000
+    },
+    "git": "git version 2.39.5 (Apple Git-154)",
+    "packages": {
+      "shellingham": "1.5.4",
+      "markdown-it-py": "4.3.0",
+      "mlx-lm": "0.32.2",
+      "sentencepiece": "0.2.3",
+      "httpx2": "2.17.0",
+      "regex": "2026.12.2",
+      "protobuf": "7.36.2",
+      "tokenizers": "0.23.3",
+      "httpcore2": "2.17.0",
+      "numpy": "2.5.5",
+      "Pygments": "2.21.0",
+      "tomlkit": "0.15.3",
+      "transformers": "5.25.1",
+      "pydantic_core": "2.50.5",
+      "annotated-doc": "0.0.7",
+      "pydantic": "2.14.4",
+      "rich": "15.0.0",
+      "mlx": "0.32.5",
+      "typer": "0.29.3",
+      "huggingface_hub": "2.5.0",
+      "click": "8.5.1",
+      "pyarrow": "26.0.1",
+      "packaging": "26.4",
+      "safetensors": "0.8.0",
+      "typing-inspection": "0.4.5",
+      "tqdm": "4.70.1",
+      "h11": "0.16.0",
+      "mdurl": "0.1.2",
+      "filelock": "4.3.2",
+      "fsspec": "2026.9.0",
+      "truststore": "0.10.5",
+      "Jinja2": "3.1.6",
+      "annotated-types": "0.8.0",
+      "pip": "26.1",
+      "anyio": "4.16.0",
+      "mlx-metal": "0.32.5",
+      "typing_extensions": "4.16.0",
+      "MarkupSafe": "3.0.4",
+      "hf-xet": "1.8.0",
+      "kernels": "0.19.1",
+      "PyYAML": "6.0.4",
+      "idna": "3.20"
+    }
+  },
+  "weight_dtypes": [
+    "mlx.core.bfloat16"
+  ],
+  "generation": {
+    "prompt": "A weather station records the temperature every hour. Over the course of a day,",
+    "input_token_ids": [
+      32,
+      9104,
+      8056,
+      7424,
+      279,
+      9315,
+      1449,
+      6460,
+      13,
+      6065,
+      279,
+      3308,
+      315,
+      264,
+      1899,
+      11
+    ],
+    "prompt_tokens": 16,
+    "generated_tokens_per_trial": 64,
+    "warmups": 1,
+    "measured_repeats": 3,
+    "token_ids": [
+      279,
+      9315,
+      518,
+      220,
+      16,
+      17,
+      25,
+      15,
+      15,
+      5851,
+      374,
+      220,
+      22,
+      17,
+      12348,
+      68723,
+      13,
+      3216,
+      220,
+      18,
+      25,
+      15,
+      15,
+      5851,
+      11,
+      279,
+      9315,
+      702,
+      40382,
+      311,
+      220,
+      23,
+      19,
+      12348,
+      68723,
+      13,
+      1416,
+      279,
+      9315,
+      9539,
+      311,
+      10000,
+      518,
+      279,
+      1852,
+      4379,
+      11,
+      1128,
+      686,
+      387,
+      279,
+      9315,
+      518,
+      220,
+      21,
+      25,
+      15,
+      15,
+      5851,
+      5267,
+      1249,
+      8253,
+      279,
+      9315
+    ],
+    "text": " the temperature at 12:00 PM is 72 degrees Fahrenheit. By 3:00 PM, the temperature has risen to 84 degrees Fahrenheit. If the temperature continues to rise at the same rate, what will be the temperature at 6:00 PM?\nTo determine the temperature",
+    "trials": [
+      {
+        "ttft_ms": 105.75774998869747,
+        "decode_tokens_s": 29.780575655637954
+      },
+      {
+        "ttft_ms": 103.88629196677357,
+        "decode_tokens_s": 29.556913714132225
+      },
+      {
+        "ttft_ms": 103.99833403062075,
+        "decode_tokens_s": 29.606429523543227
+      }
+    ],
+    "median_ttft_ms": 103.99833403062075,
+    "median_decode_tokens_s": 29.606429523543227
+  },
+  "generation_peak_mlx_bytes_since_launch": 3104770772,
+  "quality": {
+    "perplexity": 23.173713635580526,
+    "predictions": 3825,
+    "passages": [
+      {
+        "row": 2095,
+        "predictions": 111,
+        "nll_sum": 330.7217712402344
+      },
+      {
+        "row": 2099,
+        "predictions": 127,
+        "nll_sum": 397.81207275390625
+      },
+      {
+        "row": 2101,
+        "predictions": 115,
+        "nll_sum": 341.4261169433594
+      },
+      {
+        "row": 2105,
+        "predictions": 94,
+        "nll_sum": 332.57171630859375
+      },
+      {
+        "row": 2106,
+        "predictions": 127,
+        "nll_sum": 392.1732177734375
+      },
+      {
+        "row": 2113,
+        "predictions": 127,
+        "nll_sum": 317.86328125
+      },
+      {
+        "row": 2155,
+        "predictions": 119,
+        "nll_sum": 435.38916015625
+      },
+      {
+        "row": 2156,
+        "predictions": 85,
+        "nll_sum": 239.1630401611328
+      },
+      {
+        "row": 2161,
+        "predictions": 77,
+        "nll_sum": 143.42776489257812
+      },
+      {
+        "row": 2162,
+        "predictions": 127,
+        "nll_sum": 376.9344482421875
+      },
+      {
+        "row": 2163,
+        "predictions": 127,
+        "nll_sum": 392.44708251953125
+      },
+      {
+        "row": 2170,
+        "predictions": 111,
+        "nll_sum": 337.7210693359375
+      },
+      {
+        "row": 2171,
+        "predictions": 127,
+        "nll_sum": 394.7999267578125
+      },
+      {
+        "row": 2172,
+        "predictions": 118,
+        "nll_sum": 352.3848571777344
+      },
+      {
+        "row": 2176,
+        "predictions": 127,
+        "nll_sum": 419.07769775390625
+      },
+      {
+        "row": 2177,
+        "predictions": 127,
+        "nll_sum": 425.32373046875
+      },
+      {
+        "row": 2178,
+        "predictions": 127,
+        "nll_sum": 405.7770080566406
+      },
+      {
+        "row": 2179,
+        "predictions": 127,
+        "nll_sum": 462.7662048339844
+      },
+      {
+        "row": 2183,
+        "predictions": 127,
+        "nll_sum": 318.16619873046875
+      },
+      {
+        "row": 2184,
+        "predictions": 127,
+        "nll_sum": 455.03857421875
+      },
+      {
+        "row": 2191,
+        "predictions": 127,
+        "nll_sum": 317.3377990722656
+      },
+      {
+        "row": 2192,
+        "predictions": 127,
+        "nll_sum": 357.8974609375
+      },
+      {
+        "row": 2193,
+        "predictions": 127,
+        "nll_sum": 402.537109375
+      },
+      {
+        "row": 2197,
+        "predictions": 127,
+        "nll_sum": 400.13153076171875
+      },
+      {
+        "row": 2198,
+        "predictions": 127,
+        "nll_sum": 372.9779052734375
+      },
+      {
+        "row": 2202,
+        "predictions": 127,
+        "nll_sum": 419.0018005371094
+      },
+      {
+        "row": 2203,
+        "predictions": 127,
+        "nll_sum": 455.15576171875
+      },
+      {
+        "row": 2204,
+        "predictions": 74,
+        "nll_sum": 306.03167724609375
+      },
+      {
+        "row": 2208,
+        "predictions": 127,
+        "nll_sum": 348.9938659667969
+      },
+      {
+        "row": 2212,
+        "predictions": 127,
+        "nll_sum": 436.96417236328125
+      },
+      {
+        "row": 2213,
+        "predictions": 127,
+        "nll_sum": 496.8856506347656
+      },
+      {
+        "row": 2214,
+        "predictions": 127,
+        "nll_sum": 437.146484375
+      }
+    ]
+  },
+  "peak_mlx_bytes": 3323441300,
+  "peak_process_rss_bytes": 3391864832,
+  "status": "success"
+}

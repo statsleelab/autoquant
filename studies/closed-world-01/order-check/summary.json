@@ -1,0 +1,102 @@
+{
+  "random": {
+    "rank": 5,
+    "regret": 0.003994488460470791,
+    "top10": 8,
+    "exact": 2
+  },
+  "heuristic": {
+    "rank": 10,
+    "regret": 0.009096148928652514,
+    "top10": 8,
+    "exact": 0
+  },
+  "search/batch": {
+    "rank": 40.125,
+    "regret": 0.02155033324013028,
+    "top10": 0,
+    "exact": 0,
+    "selected": [
+      "446868",
+      "664848",
+      "684486",
+      "684684",
+      "648846",
+      "868464",
+      "846864",
+      "684864"
+    ],
+    "first_option": 7,
+    "decision_count": 8,
+    "median_menu_position": 5.0,
+    "within_first10": 57,
+    "low_first_group": 59,
+    "noninitial_queries": 64
+  },
+  "search/sequential": {
+    "rank": 38.875,
+    "regret": 0.020722477298342035,
+    "top10": 1,
+    "exact": 0,
+    "selected": [
+      "648684",
+      "664848",
+      "648486",
+      "684846",
+      "446868",
+      "868464",
+      "846864",
+      "684864"
+    ],
+    "first_option": 35,
+    "decision_count": 64,
+    "median_menu_position": 1.0,
+    "within_first10": 54,
+    "low_first_group": 61,
+    "noninitial_queries": 64
+  },
+  "order-check/batch": {
+    "rank": 13.375,
+    "regret": 0.008621792775130588,
+    "top10": 3,
+    "exact": 1,
+    "selected": [
+      "886464",
+      "846846",
+      "848466",
+      "646488",
+      "864486",
+      "886446",
+      "848646",
+      "864486"
+    ],
+    "first_option": 6,
+    "decision_count": 8,
+    "median_menu_position": 5.0,
+    "within_first10": 54,
+    "low_first_group": 20,
+    "noninitial_queries": 64
+  },
+  "order-check/sequential": {
+    "rank": 13.125,
+    "regret": 0.008518507636488093,
+    "top10": 3,
+    "exact": 1,
+    "selected": [
+      "668448",
+      "846846",
+      "848466",
+      "646488",
+      "864486",
+      "864468",
+      "848646",
+      "684486"
+    ],
+    "first_option": 23,
+    "decision_count": 64,
+    "median_menu_position": 4.5,
+    "within_first10": 47,
+    "low_first_group": 16,
+    "noninitial_queries": 64
+  }
+}

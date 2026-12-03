@@ -1,0 +1,14 @@
+{
+  "ppl_ceiling": 12.650930836042328,
+  "speed_floor": 27.471670038568874,
+  "reference": "20261203T032832Z-79fa022d",
+  "quality_ratio": 1.05,
+  "speed_ratio": 0.9,
+  "candidate_budget": 5,
+  "proposer": "qwen3.5:9b",
+  "group_size": 64,
+  "mode": "affine",
+  "device_objective": "lowest peak MLX bytes among eligible candidates",
+  "tiebreak": "lower development perplexity",
+  "final_repeats": 2
+}

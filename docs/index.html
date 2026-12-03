@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="A blind, equal-budget comparison of Pi AutoResearch, random search, and a sensitivity rule over 90 measured MLX quantization layouts.">
+<title>AutoQuant | Can Pi find the best quantized model?</title>
+<link rel="stylesheet" href="report.css">
+</head>
+<body>
+<a class="skip" href="#findings">Skip to findings</a>
+<header><div class="shell bar"><a class="brand" href="./">AutoQuant</a><nav aria-label="Main"><a href="#findings">Findings</a><a href="#design">Methods</a><a href="#records">Data &amp; code</a></nav></div></header>
+<main class="shell">
+<section class="lead" aria-labelledby="title">
+<p class="byline">Stats Lee Lab <span> / </span> Research report <span> / </span> <time datetime="2026-12-03">3 December 2026</time></p>
+<h1 id="title">Can Pi find the best quantized model in ten tries?</h1>
+<p class="abstract">We measured all 90 mixed-precision layouts in a fixed search space for Qwen2.5-1.5B. A compact model came close to BF16 quality. With ten chances to find it, sequential Pi reached a mean best rank of <strong>30.35</strong>. Random search reached <strong>7.50</strong>.</p>
+</section>
+<section id="findings" aria-labelledby="findings-title">
+<h2 id="findings-title">What each search method found</h2>
+<p>Each method started with the same two observations in each of 20 paired runs. The sensitivity rule reached the top ten every time. Random search found the exact development optimum four times. Neither Pi method found a layout within 0.25% of optimal development perplexity (PPL).</p>
+<div class="scroll" tabindex="0" role="region" aria-label="Search results, horizontally scrollable">
+<table><caption>After ten queries per run. Lower rank, regret, and held-out PPL are better.</caption><thead><tr><th scope="col">Search method</th><th scope="col">Mean best rank</th><th scope="col">Mean regret¹</th><th scope="col">Rank 1</th><th scope="col">Top 5</th><th scope="col">Top 10</th><th scope="col">Held-out PPL²</th></tr></thead>
+<tbody>
+<tr><th scope="row">Random</th><td>7.50</td><td>0.005273</td><td>4/20</td><td>11/20</td><td>15/20</td><td>15.8182</td></tr>
+<tr><th scope="row">Sensitivity rule</th><td>9.40</td><td>0.008615</td><td>0/20</td><td>2/20</td><td>20/20</td><td>15.8355</td></tr>
+<tr><th scope="row">Batch Pi</th><td>30.85</td><td>0.016419</td><td>0/20</td><td>2/20</td><td>3/20</td><td>16.0025</td></tr>
+<tr><th scope="row">Sequential Pi</th><td>30.35</td><td>0.016088</td><td>0/20</td><td>2/20</td><td>4/20</td><td>15.9986</td></tr>
+</tbody></table></div>
+<p class="note">¹ Excess mean negative log-likelihood above the measured development optimum, in nats per predicted token. ² Mean test PPL of the layouts selected across the 20 starts.</p>
+<figure><img src="search-efficiency.png" width="1350" height="810" alt="Mean best development perplexity decreases identically for the first two queries. By query ten, random search has the lowest curve, followed by the sensitivity rule. The two Pi curves finish close to one another."><figcaption>Each point averages the best PPL seen so far across paired starts. The horizontal reference marks the development optimum of 16.9014. <a href="https://github.com/statsleelab/autoquant/blob/main/studies/closed-world-01/curves.csv">Curve data</a></figcaption></figure>
+<h3>How much did feedback help?</h3>
+<p>Against batch Pi, sequential Pi won three starts, tied sixteen, and lost one. Its mean regret difference was −0.000331 nats/token, with a simultaneous one-sided upper bound of +0.004207. Its selected layouts improved mean held-out PPL by 0.025%. The protocol required a 0.25% improvement on held-out PPL and an adjusted upper bound below −log(1.0025) against each control. Sequential Pi missed that threshold against all three. <a href="https://github.com/statsleelab/autoquant/blob/main/studies/closed-world-01/report.md">Paired comparisons</a></p>
+</section>
+<section id="design"><h2>How the experiment worked</h2>
+<p>We grouped the first 24 transformer blocks into six consecutive groups of four. Assigning two groups each to 4, 6, and 8 bits gives exactly 90 layouts. The last four blocks and the tied embedding stayed at 8 bits. Every layout had 1,359,576,064 bytes of stored tensor data and decoded at least 90% as fast as BF16 on the M4.</p>
+<p>A separate evaluator measured mean token loss on 48 development passages and sealed the score table. The local Qwen3.5-9B proposer saw available layouts, prior sensitivity measurements, and only the scores revealed within its current run. Pi AutoResearch managed experiments and recorded decisions. Batch Pi committed to its remaining eight choices together. Sequential Pi received feedback after each choice. The sensitivity rule ranked candidates by the estimated sum of their precision penalties. Random search sampled without replacement.</p>
+<p>We froze all selections before scoring fresh test data. The uncertainty calculation resampled paired starts 20,000 times. Those starts measure variation within one search space. They do not measure variation across model families, hardware, or corpora. <a href="https://github.com/statsleelab/autoquant/blob/main/studies/closed-world-01/protocol.json">Fixed protocol</a></p>
+<h3>The best measured layout</h3>
+<p>Layout <code>848466</code> put its six groups at 8, 4, 8, 4, 6, and 6 bits. Its tensor payload was <strong>17.1% smaller than uniform 8-bit</strong>. On 128 fresh WikiText-2 passages (15,156 predicted tokens), its PPL was <strong>15.7250</strong>, compared with 15.6154 for BF16 and 15.6327 for uniform 8-bit. It answered 101 of 128 ARC-Challenge questions correctly. Both reference models answered 100. The one-question difference leaves task accuracy uncertain.</p>
+<p>The development runner-up was only 0.027% above the best PPL. Three layouts fell within 0.25% of the optimum. Ten random queries had a 30.1% chance of finding at least one of those three. The exhaustive GPU measurements took 13.8 minutes, excluding setup, reference models, and held-out tests. Across 20 starts, batch Pi sessions took 4.1 minutes in total and sequential sessions took 30.9 minutes. <a href="https://github.com/statsleelab/autoquant/blob/main/studies/closed-world-01/candidates.csv">All 90 candidates</a></p>
+</section>
+<section><h2>Why the candidate menu mattered</h2>
+<p>The primary study presented candidates in sorted order. Sequential Pi selected from the first ten menu positions in 135 of its 160 additional queries. We repeated the first eight starts with shuffled menus, preserving the budget, model, and seeds. Sequential Pi’s mean best rank improved from <strong>38.88 to 13.12</strong>, and batch Pi improved from 40.12 to 13.38. Random search averaged rank 5.00 on those same starts.</p>
+<p>This eight-start diagnostic was designed after inspecting the original choices. It shows sensitivity to presentation order. An independent test of adaptive feedback would need to counterbalance order in advance and repeat the comparison on fresh landscapes. <a href="https://github.com/statsleelab/autoquant/blob/main/studies/closed-world-01/order-check/report.md">Order diagnostic and log audit</a></p>
+</section>
+<section><h2>What the earlier studies established</h2>
+<dl>
+<dt>Five-proposal pilot</dt><dd>All five mixed layouts failed the development PPL gate. On the 32-passage holdout, uniform 8-bit scored 18.0728 PPL versus 18.0326 for BF16, while decoding at roughly 58 versus 30 tokens/s. <a href="https://github.com/statsleelab/autoquant/blob/main/studies/pilot-a5a9c3fc/report.md">Pilot results</a></dd>
+<dt>Sensitivity-guided search</dt><dd>Eight shared probes isolated the effect of lowering individual regions to 4 bits. A simple rule then kept the embedding at 8 bits and lowered the middle 20 blocks. Its held-out PPL increase was 4.77% versus BF16, within the 5% limit. Pi’s selection increased PPL by 8.43%. <a href="https://github.com/statsleelab/autoquant/blob/main/studies/sensitivity-01/report.md">Sensitivity results</a></dd>
+<dt>Independent confirmation</dt><dd>On 256 fresh passages, the earlier 20-block layout increased PPL by 4.72%, with a one-sided 95% upper bound of 5.20%. Both follow-up methods chose the same 22-block layout, which increased PPL by 5.62%. The confirmation rules selected uniform 8-bit for deployment. <a href="https://github.com/statsleelab/autoquant/blob/main/studies/confirmation-01/report.md">Confirmation results</a></dd>
+</dl><p class="note">Each phase used its own text samples. Compare perplexities within the same phase and split.</p>
+</section>
+<section id="records"><h2>Data, code, and checkpoints</h2>
+<p>The archive includes the MLX measurement code, frozen protocols, passage-level losses, all proposal histories, saved Pi decisions, and held-out evaluations. The model downloads contain the three uniform component checkpoints and the independently exported confirmation checkpoint.</p>
+<ul class="resources"><li><a href="https://github.com/statsleelab/autoquant">Research repository</a></li><li><a href="https://github.com/statsleelab/autoquant/blob/main/studies/closed-world-01/REPLAY.md">Replay instructions</a></li><li><a href="https://github.com/statsleelab/autoquant/blob/main/studies/closed-world-01/repetitions.csv">Per-run results</a></li><li><a href="https://github.com/statsleelab/autoquant/releases/tag/research-v1">MLX checkpoint downloads</a></li></ul>
+</section>
+</main><footer class="shell">AutoQuant · Stats Lee Lab</footer>
+</body></html>

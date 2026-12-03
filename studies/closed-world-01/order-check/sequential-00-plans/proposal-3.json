@@ -1,0 +1,136 @@
+{
+  "selected": [
+    "864684"
+  ],
+  "reasons": [
+    "This layout prioritizes the most sensitive 4-bit groups (indices 2 and 3) identified by high prior NLL increases, while maintaining 8-bit precision for the shared embedding and last four blocks to minimize overall loss."
+  ],
+  "requests": [
+    {
+      "publicInfo": {
+        "single_group_prior": [
+          0.034403,
+          0.009278,
+          0.005894,
+          0.003096,
+          0.003039,
+          0.015433
+        ],
+        "observed": [
+          {
+            "code": "488664",
+            "nll": 2.88757495,
+            "feasible": true
+          },
+          {
+            "code": "486648",
+            "nll": 2.88127599,
+            "feasible": true
+          },
+          {
+            "code": "848664",
+            "nll": 2.84352967,
+            "feasible": true
+          }
+        ],
+        "available": [
+          "668448",
+          "466848",
+          "848646",
+          "886464",
+          "684684",
+          "864684",
+          "884664",
+          "488646",
+          "644886",
+          "866844",
+          "486684",
+          "466488",
+          "486846",
+          "484668",
+          "648684",
+          "866448",
+          "864864",
+          "684486",
+          "644868",
+          "468486",
+          "868464",
+          "664848",
+          "488466",
+          "648648",
+          "446886",
+          "866484",
+          "846486",
+          "688464",
+          "684864",
+          "886644",
+          "464886",
+          "844668",
+          "864468",
+          "846684",
+          "486468",
+          "446688",
+          "466884",
+          "468864",
+          "884646",
+          "464868",
+          "484866",
+          "468468",
+          "668484",
+          "684846",
+          "864846",
+          "484686",
+          "646488",
+          "688644",
+          "664884",
+          "684468",
+          "668844",
+          "686484",
+          "448866",
+          "486864",
+          "886446",
+          "686448",
+          "468846",
+          "648468",
+          "846846",
+          "848466",
+          "686844",
+          "688446",
+          "648846",
+          "846648",
+          "448668",
+          "864486",
+          "648486",
+          "448686",
+          "846468",
+          "884466",
+          "844686",
+          "868446",
+          "648864",
+          "468648",
+          "846864",
+          "468684",
+          "844866",
+          "486486",
+          "644688",
+          "684648",
+          "446868",
+          "664488",
+          "646848",
+          "464688",
+          "868644",
+          "646884",
+          "864648"
+        ],
+        "already_locked": [
+          "864684"
+        ]
+      },
+      "need": 1,
+      "text": "{\"codes\":[\"864684\"],\"reason\":\"This layout prioritizes the most sensitive 4-bit groups (indices 2 and 3) identified by high prior NLL increases, while maintaining 8-bit precision for the shared embedding and last four blocks to minimize overall loss.\"}",
+      "eval_count": 61,
+      "total_duration": 8123921584
+    }
+  ],
+  "observations_at_lock": 3
+}

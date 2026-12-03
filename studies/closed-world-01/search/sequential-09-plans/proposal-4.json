@@ -1,0 +1,140 @@
+{
+  "selected": [
+    "468684"
+  ],
+  "reasons": [
+    "This candidate retains the high-precision 8-bit blocks for the last four positions and shared embedding while upgrading the most sensitive early block (index 1) from 4 to 6 bits, directly addressing the observed NLL increase in that group."
+  ],
+  "requests": [
+    {
+      "publicInfo": {
+        "single_group_prior": [
+          0.034403,
+          0.009278,
+          0.005894,
+          0.003096,
+          0.003039,
+          0.015433
+        ],
+        "observed": [
+          {
+            "code": "446868",
+            "nll": 2.87176063,
+            "feasible": true
+          },
+          {
+            "code": "688464",
+            "nll": 2.8442885,
+            "feasible": true
+          },
+          {
+            "code": "446688",
+            "nll": 2.87329028,
+            "feasible": true
+          },
+          {
+            "code": "448686",
+            "nll": 2.87381132,
+            "feasible": true
+          }
+        ],
+        "available": [
+          "446886",
+          "448668",
+          "448866",
+          "464688",
+          "464868",
+          "464886",
+          "466488",
+          "466848",
+          "466884",
+          "468468",
+          "468486",
+          "468648",
+          "468684",
+          "468846",
+          "468864",
+          "484668",
+          "484686",
+          "484866",
+          "486468",
+          "486486",
+          "486648",
+          "486684",
+          "486846",
+          "486864",
+          "488466",
+          "488646",
+          "488664",
+          "644688",
+          "644868",
+          "644886",
+          "646488",
+          "646848",
+          "646884",
+          "648468",
+          "648486",
+          "648648",
+          "648684",
+          "648846",
+          "648864",
+          "664488",
+          "664848",
+          "664884",
+          "668448",
+          "668484",
+          "668844",
+          "684468",
+          "684486",
+          "684648",
+          "684684",
+          "684846",
+          "684864",
+          "686448",
+          "686484",
+          "686844",
+          "688446",
+          "688644",
+          "844668",
+          "844686",
+          "844866",
+          "846468",
+          "846486",
+          "846648",
+          "846684",
+          "846846",
+          "846864",
+          "848466",
+          "848646",
+          "848664",
+          "864468",
+          "864486",
+          "864648",
+          "864684",
+          "864846",
+          "864864",
+          "866448",
+          "866484",
+          "866844",
+          "868446",
+          "868464",
+          "868644",
+          "884466",
+          "884646",
+          "884664",
+          "886446",
+          "886464",
+          "886644"
+        ],
+        "already_locked": [
+          "468684"
+        ]
+      },
+      "need": 1,
+      "text": "{\"codes\":[\"468684\"],\"reason\":\"This candidate retains the high-precision 8-bit blocks for the last four positions and shared embedding while upgrading the most sensitive early block (index 1) from 4 to 6 bits, directly addressing the observed NLL increase in that group.\"}",
+      "eval_count": 65,
+      "total_duration": 8537771625
+    }
+  ],
+  "observations_at_lock": 4
+}

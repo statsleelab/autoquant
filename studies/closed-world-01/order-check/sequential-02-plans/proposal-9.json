@@ -1,0 +1,160 @@
+{
+  "selected": [
+    "846486"
+  ],
+  "reasons": [
+    "This candidate places the most sensitive 8-bit groups (indices 0 and 2) in positions where they previously caused significant NLL increases, while assigning less sensitive 4-bit groups to the remaining slots."
+  ],
+  "requests": [
+    {
+      "publicInfo": {
+        "single_group_prior": [
+          0.034403,
+          0.009278,
+          0.005894,
+          0.003096,
+          0.003039,
+          0.015433
+        ],
+        "observed": [
+          {
+            "code": "684486",
+            "nll": 2.83815833,
+            "feasible": true
+          },
+          {
+            "code": "486864",
+            "nll": 2.88492167,
+            "feasible": true
+          },
+          {
+            "code": "688464",
+            "nll": 2.8442885,
+            "feasible": true
+          },
+          {
+            "code": "684846",
+            "nll": 2.84660415,
+            "feasible": true
+          },
+          {
+            "code": "648864",
+            "nll": 2.84817983,
+            "feasible": true
+          },
+          {
+            "code": "468864",
+            "nll": 2.88746628,
+            "feasible": true
+          },
+          {
+            "code": "684864",
+            "nll": 2.85299238,
+            "feasible": true
+          },
+          {
+            "code": "848466",
+            "nll": 2.82739785,
+            "feasible": true
+          },
+          {
+            "code": "864846",
+            "nll": 2.84644222,
+            "feasible": true
+          }
+        ],
+        "available": [
+          "668844",
+          "484668",
+          "686484",
+          "486648",
+          "448668",
+          "446868",
+          "468846",
+          "464886",
+          "668448",
+          "484686",
+          "864468",
+          "664848",
+          "468486",
+          "844866",
+          "846486",
+          "486684",
+          "648486",
+          "884664",
+          "684684",
+          "488466",
+          "646848",
+          "646884",
+          "464688",
+          "864684",
+          "844686",
+          "446886",
+          "486486",
+          "648648",
+          "466848",
+          "866448",
+          "846864",
+          "466884",
+          "464868",
+          "648846",
+          "884466",
+          "846648",
+          "866484",
+          "646488",
+          "864648",
+          "684468",
+          "864486",
+          "484866",
+          "688446",
+          "448866",
+          "886464",
+          "844668",
+          "868644",
+          "848646",
+          "644688",
+          "664884",
+          "846684",
+          "886446",
+          "486468",
+          "886644",
+          "648468",
+          "448686",
+          "686844",
+          "884646",
+          "668484",
+          "864864",
+          "648684",
+          "664488",
+          "486846",
+          "686448",
+          "468468",
+          "688644",
+          "488646",
+          "868446",
+          "848664",
+          "468648",
+          "468684",
+          "446688",
+          "846468",
+          "868464",
+          "866844",
+          "846846",
+          "684648",
+          "466488",
+          "644868",
+          "644886",
+          "488664"
+        ],
+        "already_locked": [
+          "846486"
+        ]
+      },
+      "need": 1,
+      "text": "{\"codes\":[\"846486\"],\"reason\":\"This candidate places the most sensitive 8-bit groups (indices 0 and 2) in positions where they previously caused significant NLL increases, while assigning less sensitive 4-bit groups to the remaining slots.\"}",
+      "eval_count": 57,
+      "total_duration": 8630368000
+    }
+  ],
+  "observations_at_lock": 9
+}

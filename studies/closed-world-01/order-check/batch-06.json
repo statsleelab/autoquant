@@ -1,0 +1,78 @@
+{
+  "arm": "batch",
+  "rep": 6,
+  "history": [
+    {
+      "code": "846864",
+      "nll": 2.8403755697318323,
+      "speed": 68.91723668859012,
+      "feasible": true,
+      "decision": "keep"
+    },
+    {
+      "code": "684864",
+      "nll": 2.8529923767913217,
+      "speed": 69.15279210513376,
+      "feasible": true,
+      "decision": "discard"
+    },
+    {
+      "code": "486486",
+      "nll": 2.872974510549138,
+      "speed": 68.29698421181561,
+      "feasible": true,
+      "decision": "discard"
+    },
+    {
+      "code": "864846",
+      "nll": 2.84644222094583,
+      "speed": 69.60549294657545,
+      "feasible": true,
+      "decision": "discard"
+    },
+    {
+      "code": "644868",
+      "nll": 2.8410089757359183,
+      "speed": 69.8293610065542,
+      "feasible": true,
+      "decision": "discard"
+    },
+    {
+      "code": "484866",
+      "nll": 2.879306319509564,
+      "speed": 69.48958553836769,
+      "feasible": true,
+      "decision": "discard"
+    },
+    {
+      "code": "446688",
+      "nll": 2.8732902767005903,
+      "speed": 68.28749706925758,
+      "feasible": true,
+      "decision": "discard"
+    },
+    {
+      "code": "448866",
+      "nll": 2.872564067068664,
+      "speed": 69.91533340585713,
+      "feasible": true,
+      "decision": "discard"
+    },
+    {
+      "code": "464886",
+      "nll": 2.881722407042465,
+      "speed": 70.10229015182291,
+      "feasible": true,
+      "decision": "discard"
+    },
+    {
+      "code": "848646",
+      "nll": 2.837813024741892,
+      "speed": 67.7794066225926,
+      "feasible": true,
+      "decision": "keep"
+    }
+  ],
+  "seconds": 11.795,
+  "pi_session": "session-batch-06-r2LFmv"
+}

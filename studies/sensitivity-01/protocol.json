@@ -1,0 +1,13 @@
+{
+  "budget_per_arm": 5,
+  "ppl_ceiling": 12.650930836042328,
+  "speed_floor": 27.471670038568874,
+  "groups": "0..6 are consecutive four-block groups; 7 is the tied embedding",
+  "start": "all eight bits",
+  "selection": "smallest eligible peak then lowest perplexity across shared and arm records",
+  "greedy": "rank groups by measured increase in mean token NLL; evaluate prefixes of lengths 2..6",
+  "agent": "choose one add or swap from successful measured layouts using independent agent history",
+  "final": "test split starting at raw row 2000, first 32 eligible passages; two fresh processes per unique layout and short or 512-token input, reverse order on repeat",
+  "test_start": 2000,
+  "long_tokens": 512
+}

@@ -1,0 +1,344 @@
+{
+  "experiment_id": "20261203T032832Z-79fa022d",
+  "model": "Qwen/Qwen2.5-1.5B",
+  "model_revision": "8faed761d45a263340a0528343f099c05c9a4323",
+  "tokenizer_revision": "8faed761d45a263340a0528343f099c05c9a4323",
+  "quantization": "none",
+  "seed": 17,
+  "data": {
+    "repository": "Salesforce/wikitext",
+    "revision": "b08601e04326c79dfdd32d625aee71d232d685c3",
+    "file": "wikitext-2-raw-v1/validation-00000-of-00001.parquet",
+    "passages": 32,
+    "min_tokens": 64,
+    "max_tokens": 128,
+    "sha256": "204929b7ff9d6184953f867dedb860e40aa69c078fc1e54b3baaa8fb28511c4c"
+  },
+  "file_sha256": {
+    "benchmark.py": "21c1d80add0d613ea857fb21c38a22722b6bcf37cb650e3d1591225c9ab536ef",
+    "assets.py": "cde3a962d3e352bbf598a1027d55357c96021b73d14e49c77915b209f1da991c",
+    "requirements.lock": "63ce66686d4deafb9e9d18d799cac53f2dd88c7b6c046043b7f88188e394090a"
+  },
+  "environment": {
+    "architecture": "arm64",
+    "macos": "15.1",
+    "os_build": "24B2083",
+    "python": "3.12.13",
+    "device": {
+      "device_name": "Apple M4",
+      "max_recommended_working_set_size": 11453251584,
+      "memory_size": 17179869184,
+      "architecture": "applegpu_g16g",
+      "max_buffer_length": 8589934592,
+      "resource_limit": 499000
+    },
+    "git": "git version 2.39.5 (Apple Git-154)",
+    "packages": {
+      "shellingham": "1.5.4",
+      "markdown-it-py": "4.3.0",
+      "mlx-lm": "0.32.2",
+      "sentencepiece": "0.2.3",
+      "httpx2": "2.17.0",
+      "regex": "2026.12.2",
+      "protobuf": "7.36.2",
+      "tokenizers": "0.23.3",
+      "httpcore2": "2.17.0",
+      "numpy": "2.5.5",
+      "Pygments": "2.21.0",
+      "tomlkit": "0.15.3",
+      "transformers": "5.25.1",
+      "pydantic_core": "2.50.5",
+      "annotated-doc": "0.0.7",
+      "pydantic": "2.14.4",
+      "rich": "15.0.0",
+      "mlx": "0.32.5",
+      "typer": "0.29.3",
+      "huggingface_hub": "2.5.0",
+      "click": "8.5.1",
+      "pyarrow": "26.0.1",
+      "packaging": "26.4",
+      "safetensors": "0.8.0",
+      "typing-inspection": "0.4.5",
+      "tqdm": "4.70.1",
+      "h11": "0.16.0",
+      "mdurl": "0.1.2",
+      "filelock": "4.3.2",
+      "fsspec": "2026.9.0",
+      "truststore": "0.10.5",
+      "Jinja2": "3.1.6",
+      "annotated-types": "0.8.0",
+      "pip": "26.1",
+      "anyio": "4.16.0",
+      "mlx-metal": "0.32.5",
+      "typing_extensions": "4.16.0",
+      "MarkupSafe": "3.0.4",
+      "hf-xet": "1.8.0",
+      "kernels": "0.19.1",
+      "PyYAML": "6.0.4",
+      "idna": "3.20"
+    }
+  },
+  "weight_dtypes": [
+    "mlx.core.bfloat16"
+  ],
+  "generation": {
+    "prompt": "A weather station records the temperature every hour. Over the course of a day,",
+    "prompt_tokens": 16,
+    "generated_tokens_per_trial": 64,
+    "warmups": 1,
+    "measured_repeats": 3,
+    "token_ids": [
+      279,
+      9315,
+      518,
+      220,
+      16,
+      17,
+      25,
+      15,
+      15,
+      5851,
+      374,
+      220,
+      22,
+      17,
+      12348,
+      68723,
+      13,
+      3216,
+      220,
+      18,
+      25,
+      15,
+      15,
+      5851,
+      11,
+      279,
+      9315,
+      702,
+      40382,
+      311,
+      220,
+      23,
+      19,
+      12348,
+      68723,
+      13,
+      1416,
+      279,
+      9315,
+      9539,
+      311,
+      10000,
+      518,
+      279,
+      1852,
+      4379,
+      11,
+      1128,
+      686,
+      387,
+      279,
+      9315,
+      518,
+      220,
+      21,
+      25,
+      15,
+      15,
+      5851,
+      5267,
+      1249,
+      8253,
+      279,
+      9315
+    ],
+    "text": " the temperature at 12:00 PM is 72 degrees Fahrenheit. By 3:00 PM, the temperature has risen to 84 degrees Fahrenheit. If the temperature continues to rise at the same rate, what will be the temperature at 6:00 PM?\nTo determine the temperature",
+    "trials": [
+      {
+        "ttft_ms": 103.32729096990079,
+        "decode_tokens_s": 30.6167805107169
+      },
+      {
+        "ttft_ms": 98.55345799587667,
+        "decode_tokens_s": 30.272475706094667
+      },
+      {
+        "ttft_ms": 100.70974996779114,
+        "decode_tokens_s": 30.52407782063208
+      }
+    ],
+    "median_ttft_ms": 100.70974996779114,
+    "median_decode_tokens_s": 30.52407782063208
+  },
+  "generation_peak_mlx_bytes_since_launch": 3104770772,
+  "quality": {
+    "perplexity": 12.048505558135549,
+    "predictions": 3587,
+    "passages": [
+      {
+        "row": 3,
+        "predictions": 127,
+        "nll_sum": 240.53897094726562
+      },
+      {
+        "row": 7,
+        "predictions": 127,
+        "nll_sum": 202.51747131347656
+      },
+      {
+        "row": 8,
+        "predictions": 79,
+        "nll_sum": 199.40940856933594
+      },
+      {
+        "row": 9,
+        "predictions": 68,
+        "nll_sum": 197.60113525390625
+      },
+      {
+        "row": 17,
+        "predictions": 127,
+        "nll_sum": 305.79901123046875
+      },
+      {
+        "row": 18,
+        "predictions": 127,
+        "nll_sum": 314.20111083984375
+      },
+      {
+        "row": 22,
+        "predictions": 93,
+        "nll_sum": 249.9858856201172
+      },
+      {
+        "row": 23,
+        "predictions": 113,
+        "nll_sum": 315.8389892578125
+      },
+      {
+        "row": 24,
+        "predictions": 63,
+        "nll_sum": 157.4890899658203
+      },
+      {
+        "row": 28,
+        "predictions": 77,
+        "nll_sum": 146.97544860839844
+      },
+      {
+        "row": 31,
+        "predictions": 67,
+        "nll_sum": 178.0729522705078
+      },
+      {
+        "row": 35,
+        "predictions": 127,
+        "nll_sum": 350.0869445800781
+      },
+      {
+        "row": 36,
+        "predictions": 127,
+        "nll_sum": 302.8569641113281
+      },
+      {
+        "row": 41,
+        "predictions": 63,
+        "nll_sum": 122.44989013671875
+      },
+      {
+        "row": 42,
+        "predictions": 127,
+        "nll_sum": 364.9971923828125
+      },
+      {
+        "row": 43,
+        "predictions": 85,
+        "nll_sum": 212.72108459472656
+      },
+      {
+        "row": 49,
+        "predictions": 127,
+        "nll_sum": 226.76943969726562
+      },
+      {
+        "row": 50,
+        "predictions": 127,
+        "nll_sum": 299.52606201171875
+      },
+      {
+        "row": 54,
+        "predictions": 127,
+        "nll_sum": 244.04083251953125
+      },
+      {
+        "row": 55,
+        "predictions": 127,
+        "nll_sum": 391.3120422363281
+      },
+      {
+        "row": 56,
+        "predictions": 127,
+        "nll_sum": 381.44281005859375
+      },
+      {
+        "row": 60,
+        "predictions": 127,
+        "nll_sum": 310.46734619140625
+      },
+      {
+        "row": 61,
+        "predictions": 127,
+        "nll_sum": 357.2935485839844
+      },
+      {
+        "row": 62,
+        "predictions": 127,
+        "nll_sum": 367.08026123046875
+      },
+      {
+        "row": 63,
+        "predictions": 127,
+        "nll_sum": 317.4753112792969
+      },
+      {
+        "row": 67,
+        "predictions": 127,
+        "nll_sum": 309.78314208984375
+      },
+      {
+        "row": 68,
+        "predictions": 127,
+        "nll_sum": 356.96417236328125
+      },
+      {
+        "row": 69,
+        "predictions": 127,
+        "nll_sum": 312.110595703125
+      },
+      {
+        "row": 70,
+        "predictions": 127,
+        "nll_sum": 311.51470947265625
+      },
+      {
+        "row": 71,
+        "predictions": 127,
+        "nll_sum": 302.9510498046875
+      },
+      {
+        "row": 75,
+        "predictions": 85,
+        "nll_sum": 193.32139587402344
+      },
+      {
+        "row": 80,
+        "predictions": 127,
+        "nll_sum": 384.23577880859375
+      }
+    ]
+  },
+  "peak_mlx_bytes": 3323441300,
+  "peak_process_rss_bytes": 1367277568,
+  "status": "success"
+}
