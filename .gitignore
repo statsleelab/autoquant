@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+node_modules/
+.DS_Store
+*.safetensors
+*.tar
+**/.auto/pi/
+**/auth.json
+**/models-store.json
+**/ollama.log
